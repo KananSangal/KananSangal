@@ -20,7 +20,7 @@
 • Undergraduate       → B.Tech. in Computer Science | GL Bajaj Institute of Technology and Management.
 • Minor               → Artificial Intelligence & Machine Learning.
 • Current Project     → KYROS | AI-powered emotionally responsive smart companion | Smart India Hackathon.
-• Leadership Role    → PR & Outreach Coordinator | IEEE Student Branch, GL Bajaj.
+• Leadership Role     → PR & Outreach Coordinator | IEEE Student Branch, GL Bajaj.
 • Programme           → Women Entrepreneurship | GL Bajaj Center for Research and Incubation.
 ```
 
