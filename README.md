@@ -7,15 +7,14 @@
 </h3>
 
 <p align="center">
-  <a href="https://linkedin.com/in/kanan-sangal"><img src="https://img.shields.io/badge/LinkedIn-Kanan%20Sangal-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn" /></a>
-  <a href="https://github.com/KananSangal"><img src="https://img.shields.io/badge/GitHub-KananSangal-181717?style=for-the-badge&logo=github" alt="GitHub" /></a>
+  <a href="https://linkedin.com/in/kanan-sangal"><img src="https://img.shields.io/badge/LinkedIn-Kanan%20Sangal-0099FF?style=for-the-badge&logo=linkedin" alt="LinkedIn" /></a>
+  <a href="https://github.com/KananSangal"><img src="https://img.shields.io/badge/GitHub-KananSangal-BB99FF?style=for-the-badge&logo=github" alt="GitHub" /></a>
   <a href="https://leetcode.com/u/kanan_sangal/"><img src="https://img.shields.io/badge/LeetCode-kanan__sangal-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" /></a>
   <a href="https://scholar.google.com/citations?hl=en&user=WOBjcscAAAAJ"><img src="https://img.shields.io/badge/Google%20Scholar-Profile-4285F4?style=for-the-badge&logo=googlescholar&logoColor=white" alt="Google Scholar" /></a>
   <img src="https://komarev.com/ghpvc/?username=KananSangal&style=for-the-badge&color=FF6F00" alt="Profile views" />
 </p>
 
 ---
-
 ## About Me
 
 ```text
@@ -29,30 +28,13 @@
 > I enjoy building technology at the intersection of AI, software, and real-world problem-solving — from emotion-aware embedded systems to intelligent risk analytics platforms.
 
 ---
-
-## Socials
-
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/sangal_kanan_01)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/kanan-sangal)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?logo=github&logoColor=white)](https://github.com/KananSangal)
-[![Google Scholar](https://img.shields.io/badge/Google%20Scholar-4285F4?logo=googlescholar&logoColor=white)](https://scholar.google.com/citations?hl=en&user=WOBjcscAAAAJ)
-[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?logo=leetcode&logoColor=black)](https://leetcode.com/u/kanan_sangal/)
-[![Medium](https://img.shields.io/badge/Medium-12100E?logo=medium&logoColor=white)](https://medium.com/@kanansangal)
-[![Pinterest](https://img.shields.io/badge/Pinterest-%23E60023.svg?logo=Pinterest&logoColor=white)](https://pinterest.com/kanansangal)
-[![Reddit](https://img.shields.io/badge/Reddit-%23FF4500.svg?logo=reddit&logoColor=white)](https://reddit.com/user/Fuzzy-Air-0005)
-[![Stack Overflow](https://img.shields.io/badge/Stack%20Overflow-FE7A16?logo=stack-overflow&logoColor=white)](https://stackoverflow.com/users/32683670)
-[![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/KananSangal)
-[![CodePen](https://img.shields.io/badge/CodePen-000000?logo=codepen&logoColor=white)](https://codepen.io/KananSangal)
-[![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:kanansangal@gmail.com)
-
----
-
 ## Tech Stack & Tools
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=python,html,css,js,react,bootstrap,git,github,vscode,figma,linux" />
 </p>
 
+---
 ## 🏆 Achievements
 
 → **Infosys Foundation STEM Stars Scholar (2025–26):**
@@ -79,11 +61,9 @@
 
 | Project | Description | Repo & Demo Link |
 |--------|-------------|-----------|
-|SkyTrack → Satellite Research Pipeline | A Streamlit-based pipeline for enriching satellite datasets using structured public sources and producing standardized, research-ready outputs.The application streamlines satellite metadata collection, validation, and export for research workflows by combining multiple data sources into a single interface.| [🔗 Repo](https://github.com/Naman-iitm/SkyTrack-satellite-research-pipeline) |
-| Sehat Saathi (स्वास्थ्य साथी) | Built a mobile-first health platform with symptom tracking, AI-based health guidance, aﬀordable medicine ordering, and real-time hospital discovery Integrated government health schemes, multilingual support, and low-bandwidth optimization to ensure accessibility for rural and lower-income users across India. | [🔗 Demo](https://sehat-saathi-guide.netlify.app/) |
-| Smart Portfolio Optimizer | The Smart Portfolio Optimization project is a cutting-edge financial analytics solution designed to enhance investment strategies. Leveraging advanced algorithms and data analysis, this project aims to intelligently optimize investment portfolios for maximum returns while managing risk effectively.| [🔗 Repo](https://github.com/Naman-iitm/Smart-Portfolio-Optimizer) |
-| Seed → Smart Trading & Portfolio Tracker | SEED is a modern trading simulation and portfolio analytics platform designed to provide a realistic financial dashboard experience. | [🔗 Repo](https://github.com/Naman-iitm/Seed-Smart-Trading-Portfolio-Tracking-Platform-) |
-| Adaptive Agricultural Campaign Intelligence | Production-style hackathon MVP for AI-powered agricultural marketing at scale. This is not a chatbot — the app wraps a completed LightGBM engagement model with channel intelligence, RAG agronomy retrieval, hyperlocal vernacular campaign generation, SQLite persistence, and a unified Vue application serving both farmers and marketers.| [🔗 Repo](https://github.com/Naman-iitm/terraplus) |
+| KYROS: AI Powered Emotionally Responsive Smart Companion | Designed a screen-free AI companion using an ESP32-S3, INMP441 microphone, TTP223 touch sensors, MPU6050 motion sensor, and WS2812B RGB LEDs for multimodal interaction. Developed a FastAPI + WebSockets + Whisper + LLM architecture for real-time audio, speech processing, sentiment analysis, and child-safety evaluation, with a cloud-connected parental monitoring dashboard.| [🔗 Repo](https://github.com/KananSangal/kyros-smart-companion) |
+| Project S.A.C.H.: Attendance Tracking, Risk Intelligence & Audit | Built a role-based attendance and infrastructure compliance platform with National Admin, Inspector/Auditor, and Centre Operator access levels. Implemented a React, FastAPI, Python, SQLAlchemy, and SQLite stack with RBAC, bearer-token authentication, discrepancy detection using a 10-minute rolling median, auditable attendance records, CSV reports, alerts, and role-specific dashboards.| [🔗 Demo](https://github.com/KananSangal/Project-S.A.C.H.) |
+| NetraAI: National Emergency & Transport Risk Analytics AI Platform | Developed an AI-enabled freight intelligence and highway safety platform using 36-dimensional feature extraction and a Python ML engine to estimate accident risk. Added geospatial hospital discovery, a configurable 5–50 km search radius, and human-in-the-loop emergency alerts. Built fleet monitoring and risk dashboards with Next.js, React, TypeScript, Node.js, Express, MongoDB, and Socket.IO, supporting GPS telemetry and 74+ documented API endpoints.| [🔗 Repo](https://github.com/KananSangal/Netra-AI) |
 
 ---
 
