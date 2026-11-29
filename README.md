@@ -9,7 +9,6 @@
 <p align="center">
   <a href="https://linkedin.com/in/kanan-sangal"><img src="https://img.shields.io/badge/LinkedIn-Kanan%20Sangal-0099FF?style=for-the-badge&logo=linkedin" alt="LinkedIn" /></a>
   <a href="https://github.com/KananSangal"><img src="https://img.shields.io/badge/GitHub-KananSangal-BB99FF?style=for-the-badge&logo=github" alt="GitHub" /></a>
-  <a href="https://leetcode.com/u/kanan_sangal/"><img src="https://img.shields.io/badge/LeetCode-kanan__sangal-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" /></a>
   <a href="https://scholar.google.com/citations?hl=en&user=WOBjcscAAAAJ"><img src="https://img.shields.io/badge/Google%20Scholar-Profile-4285F4?style=for-the-badge&logo=googlescholar&logoColor=white" alt="Google Scholar" /></a>
   <img src="https://komarev.com/ghpvc/?username=KananSangal&style=for-the-badge&color=FF6F00" alt="Profile views" />
 </p>
