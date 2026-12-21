@@ -34,7 +34,19 @@
 </p>
 
 ---
-## 🏆 Achievements
+##  My GitHub Analytics
+
+<div align="center">
+  <img height="180em" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=KananSangal&theme=dark" alt="GitHub profile details" />
+  <img height="180em" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=KananSangal&theme=dark" alt="Repositories per language" />
+  <img height="180em" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=KananSangal&theme=dark" alt="Most used commit languages" />
+  <img height="180em" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=KananSangal&theme=dark" alt="GitHub statistics" />
+  <img height="180em" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=KananSangal&theme=dark" alt="Productive time" />
+</div>
+
+---
+
+## Achievements
 
 → **Infosys Foundation STEM Stars Scholar (2025–26):**
 - Selected by Infosys Foundation in recognition of academic merit and commitment to higher education in STEM and Computer Science; scholarship administered by Buddy4Study.
@@ -67,7 +79,7 @@
 
 ---
 
-##  My GitHub Analytics
+<!-- ##  My GitHub Analytics
 
 <div align="center">
   <img height="180em" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=KananSangal&theme=dark" alt="GitHub profile details" />
@@ -75,7 +87,7 @@
   <img height="180em" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=KananSangal&theme=dark" alt="Most used commit languages" />
   <img height="180em" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=KananSangal&theme=dark" alt="GitHub statistics" />
   <img height="180em" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=KananSangal&theme=dark" alt="Productive time" />
-</div>
+</div> -->
 
 <!-- <p align="center">
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=KananSangal&theme=react-dark&hide_border=true&radius=10" width="100%" alt="GitHub activity graph" />
