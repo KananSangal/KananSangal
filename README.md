@@ -17,11 +17,12 @@
 ## About Me
 
 ```text
-• Undergraduate       → B.Tech. in Computer Science | GL Bajaj Institute of Technology and Management.
-• Minor               → Artificial Intelligence & Machine Learning.
-• Current Project     → KYROS | AI-powered emotionally responsive smart companion | Smart India Hackathon.
-• Leadership Role     → PR & Outreach Coordinator | IEEE Student Branch, GL Bajaj.
-• Programme           → Women Entrepreneurship | GL Bajaj Center for Research and Incubation.
+• Upcoming Research   → National Institute of Technology, Jalandhar | Department of IT, Under the guidance of Prof. Vijay Kumar Chahar.
+• Research Intern     → National Institute of Technology, tiruchirappalli | Department of CSE, Under the guidance of Prof. Mohanapriya.
+• Research Intern     → National Institute of Technology, Warangal | Department of CSE, Under the guidance of Prof. Raju Bhukya.
+• Research Intern     → National Institute of Technology, Warangal | Department of CSE, Under the guidance of Prof. Bala Prakash Rao Killi.
+• Women Entrepren.    → GL Bajaj Center for Research and Incubation.
+• Public Relations    → IEEE Student Branch, GL Bajaj Institute of Technology and Management.
 ```
 
 > I enjoy building technology at the intersection of AI, software, and real-world problem-solving — from emotion-aware embedded systems to intelligent risk analytics platforms.
